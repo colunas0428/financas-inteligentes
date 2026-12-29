@@ -1,84 +1,84 @@
 {
-  "updated": "2026-12-28T17:34:49Z",
+  "updated": "2026-12-29T15:40:07Z",
   "stocks": [
     {
       "symbol": "GALP.LS",
       "name": "Galp",
-      "price": 19.18,
-      "change": 19.18,
-      "changePct": 1818.0,
+      "price": 19.53,
+      "change": 19.53,
+      "changePct": 1853.0,
       "volume": null
     },
     {
       "symbol": "EDP.LS",
       "name": "EDP",
-      "price": 5.04,
-      "change": 5.04,
-      "changePct": 404.0,
+      "price": 5.03,
+      "change": 5.03,
+      "changePct": 403.0,
       "volume": null
     },
     {
       "symbol": "JMT.LS",
       "name": "Jerónimo Martins",
-      "price": 19.27,
-      "change": 19.27,
-      "changePct": 1827.0,
+      "price": 19.32,
+      "change": 19.32,
+      "changePct": 1832.0,
       "volume": null
     },
     {
       "symbol": "BCP.LS",
       "name": "BCP Millennium",
-      "price": 1.083,
-      "change": 1.083,
-      "changePct": 8.35,
+      "price": 1.091,
+      "change": 1.091,
+      "changePct": 9.1,
       "volume": null
     },
     {
       "symbol": "NVG.LS",
       "name": "Navigator",
-      "price": 2.948,
-      "change": 2.948,
-      "changePct": 194.8,
+      "price": 2.974,
+      "change": 2.974,
+      "changePct": 197.4,
       "volume": null
     },
     {
       "symbol": "SEM.LS",
       "name": "Semapa",
-      "price": 19.5,
-      "change": 19.5,
-      "changePct": 1850.0,
+      "price": 19.6,
+      "change": 19.6,
+      "changePct": 1860.0,
       "volume": null
     },
     {
       "symbol": "ALTR.LS",
       "name": "Altri",
-      "price": 4.115,
-      "change": 4.115,
-      "changePct": 311.5,
+      "price": 4.16,
+      "change": 4.16,
+      "changePct": 316.0,
       "volume": null
     },
     {
       "symbol": "CTT.LS",
       "name": "CTT",
-      "price": 5.505,
-      "change": 5.505,
-      "changePct": 450.5,
+      "price": 5.625,
+      "change": 5.625,
+      "changePct": 462.5,
       "volume": null
     },
     {
       "symbol": "SON.LS",
       "name": "Sonae",
-      "price": 2.42,
-      "change": 2.42,
-      "changePct": 142.0,
+      "price": 2.415,
+      "change": 2.415,
+      "changePct": 141.5,
       "volume": null
     },
     {
       "symbol": "EDPR.LS",
       "name": "EDP Renováveis",
-      "price": 14.02,
-      "change": 14.02,
-      "changePct": 1302.0,
+      "price": 14.12,
+      "change": 14.12,
+      "changePct": 1312.0,
       "volume": null
     }
   ]
