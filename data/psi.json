@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-30T14:55:56Z",
+  "updated": "2026-12-30T21:09:08Z",
   "stocks": [
     {
       "symbol": "GALP.LS",
       "name": "Galp",
-      "price": 19.525,
-      "change": 19.525,
-      "changePct": 1852.5,
+      "price": 19.475,
+      "change": 19.475,
+      "changePct": 1847.5,
       "volume": null
     },
     {
       "symbol": "EDP.LS",
       "name": "EDP",
-      "price": 5.06,
-      "change": 5.06,
-      "changePct": 406.0,
+      "price": 5.044,
+      "change": 5.044,
+      "changePct": 404.4,
       "volume": null
     },
     {
       "symbol": "JMT.LS",
       "name": "Jerónimo Martins",
-      "price": 19.49,
-      "change": 19.49,
-      "changePct": 1849.0,
+      "price": 19.45,
+      "change": 19.45,
+      "changePct": 1845.0,
       "volume": null
     },
     {
       "symbol": "BCP.LS",
       "name": "BCP Millennium",
-      "price": 1.098,
-      "change": 1.098,
-      "changePct": 9.8,
+      "price": 1.094,
+      "change": 1.094,
+      "changePct": 9.4,
       "volume": null
     },
     {
       "symbol": "NVG.LS",
       "name": "Navigator",
-      "price": 2.986,
-      "change": 2.986,
-      "changePct": 198.6,
+      "price": 2.99,
+      "change": 2.99,
+      "changePct": 199.0,
       "volume": null
     },
     {
@@ -52,17 +52,17 @@
     {
       "symbol": "ALTR.LS",
       "name": "Altri",
-      "price": 4.19,
-      "change": 4.19,
-      "changePct": 319.0,
+      "price": 4.17,
+      "change": 4.17,
+      "changePct": 317.0,
       "volume": null
     },
     {
       "symbol": "CTT.LS",
       "name": "CTT",
-      "price": 5.72,
-      "change": 5.72,
-      "changePct": 472.0,
+      "price": 5.74,
+      "change": 5.74,
+      "changePct": 474.0,
       "volume": null
     },
     {
@@ -76,9 +76,9 @@
     {
       "symbol": "EDPR.LS",
       "name": "EDP Renováveis",
-      "price": 14.19,
-      "change": 14.19,
-      "changePct": 1319.0,
+      "price": 14.11,
+      "change": 14.11,
+      "changePct": 1311.0,
       "volume": null
     }
   ]
