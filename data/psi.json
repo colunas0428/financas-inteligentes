@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-29T22:03:58Z",
+  "updated": "2026-12-30T14:55:56Z",
   "stocks": [
     {
       "symbol": "GALP.LS",
       "name": "Galp",
-      "price": 19.435,
-      "change": 19.435,
-      "changePct": 1843.5,
+      "price": 19.525,
+      "change": 19.525,
+      "changePct": 1852.5,
       "volume": null
     },
     {
       "symbol": "EDP.LS",
       "name": "EDP",
-      "price": 5.03,
-      "change": 5.03,
-      "changePct": 403.0,
+      "price": 5.06,
+      "change": 5.06,
+      "changePct": 406.0,
       "volume": null
     },
     {
       "symbol": "JMT.LS",
       "name": "Jerónimo Martins",
-      "price": 19.4,
-      "change": 19.4,
-      "changePct": 1840.0,
+      "price": 19.49,
+      "change": 19.49,
+      "changePct": 1849.0,
       "volume": null
     },
     {
       "symbol": "BCP.LS",
       "name": "BCP Millennium",
-      "price": 1.094,
-      "change": 1.094,
-      "changePct": 9.4,
+      "price": 1.098,
+      "change": 1.098,
+      "changePct": 9.8,
       "volume": null
     },
     {
       "symbol": "NVG.LS",
       "name": "Navigator",
-      "price": 2.98,
-      "change": 2.98,
-      "changePct": 198.0,
+      "price": 2.986,
+      "change": 2.986,
+      "changePct": 198.6,
       "volume": null
     },
     {
       "symbol": "SEM.LS",
       "name": "Semapa",
-      "price": 19.64,
-      "change": 19.64,
-      "changePct": 1864.0,
+      "price": 19.62,
+      "change": 19.62,
+      "changePct": 1862.0,
       "volume": null
     },
     {
       "symbol": "ALTR.LS",
       "name": "Altri",
-      "price": 4.15,
-      "change": 4.15,
-      "changePct": 315.0,
+      "price": 4.19,
+      "change": 4.19,
+      "changePct": 319.0,
       "volume": null
     },
     {
       "symbol": "CTT.LS",
       "name": "CTT",
-      "price": 5.615,
-      "change": 5.615,
-      "changePct": 461.5,
+      "price": 5.72,
+      "change": 5.72,
+      "changePct": 472.0,
       "volume": null
     },
     {
